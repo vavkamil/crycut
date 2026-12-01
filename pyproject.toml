@@ -35,10 +35,10 @@ test = [
     "pytest==9.2.0",     # Test runner; existing unittest tests remain supported
 ]
 lint = [
-    "ruff==0.17.3",  # Python linter and formatter
+    "ruff==0.17.5",  # Python linter and formatter
 ]
 typecheck = [
-    "ty==0.0.95",    # Python type checker
+    "ty==0.0.104",    # Python type checker
 ]
 dev = [
     { include-group = "test" },
