@@ -1,0 +1,13 @@
+{
+  "version": 1,
+  "source": "design.svg",
+  "source_sha256": "e775b9b5ca682c43696ba93b0abd9fea83c2c3c8d58ab764fc4057a627dec18b",
+  "profile": "stickerpix-v2",
+  "border_mm": 0.0,
+  "border_color": "#ffffff",
+  "background": "#000000",
+  "files": {
+    "sheet-print.jpg": "bbb10f514a0c526ef2c091df8a065ebb91cc1f94ea1693a307a0ed97d18a943d",
+    "sheet-cut.plt": "522dbec1687bdc845ecb8938f3762e335cd2b3cdaa7a537ec447ad1132fca0e3"
+  }
+}
