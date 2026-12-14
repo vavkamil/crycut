@@ -216,13 +216,14 @@ class ProgressTests(unittest.TestCase):
         self.addCleanup(display.finish)
         with patch("crycut.progress.time.monotonic", return_value=100) as clock:
             display.show("progress", progress())
-            paused = {**progress(None), "job_state": 5}
+            paused = {**progress(None), "job_state": 5, "alerts_raw": ":0:5401"}
             display.show("progress", paused)
             before = stream.getvalue()
             clock.return_value = 200
             display._tick()
             self.assertEqual(stream.getvalue(), before)
             self.assertIn("Interrupted", before)
+            self.assertIn("Please add paper", visible(before))
             display.show("progress", progress(10))
             clock.return_value = 201
             display._tick()

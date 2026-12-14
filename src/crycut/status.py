@@ -16,6 +16,7 @@ STATES = {
 }
 
 ALERTS = {
+    5401: "Please add paper",
     7001: "Cover open",
     7101: "Paper empty",
     7102: "Paper mismatch",
